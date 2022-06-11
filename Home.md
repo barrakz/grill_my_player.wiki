@@ -17,6 +17,7 @@ MODELE:
 MECZ 
 - drużyny
 - data
+- wynik
 
 DRUŻYNA
 - nazwa
