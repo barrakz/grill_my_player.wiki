@@ -31,6 +31,9 @@ ZAWODNIK
 OCENA
 - wybór od 1 do 10
 
+KOMENTARZ:
+- treść
+
 
 
 
