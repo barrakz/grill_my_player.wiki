@@ -13,7 +13,25 @@ filtrowanie po ocenach: ogólna, ofensywa, defensywa
 5. Podgląd profili użytkowników:
 dane: nick
 
-6. 
+MODELE: 
+MECZ 
+- drużyny
+- data
+
+DRUŻYNA
+- nazwa
+
+ZAWODNIK
+- imie
+- nazwisko
+- klub
+- wiek
+- średnia ocena
+
+OCENA
+- wybór od 1 do 10
+
+
 
 
 
